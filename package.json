@@ -1,0 +1,12 @@
+{
+  "name": "resplendent-ceylon-dashboard",
+  "version": "1.0.0",
+  "description": "Resplendent Ceylon Retail Dashboard with auth and dynamic data",
+  "scripts": {
+    "dev": "netlify dev"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^8.0.0",
+    "@netlify/functions": "^3.0.0"
+  }
+}
